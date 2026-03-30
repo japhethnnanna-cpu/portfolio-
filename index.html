@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal portfolio of [Your Name] — Frontend Developer specialising in JavaScript, HTML, and CSS." />
+  <meta name="author" content="[Your Name]" />
+  <meta property="og:title" content="[Your Name] | Portfolio" />
+  <meta property="og:description" content="Showcasing web development projects and skills." />
+  <meta property="og:type" content="website" />
+
+  <title>[our Name] | Portfolio</title>
+
+  <!-- Favicon (emoji fallback) -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💻</text></svg>" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+  <!-- ══════════════════════════════════════════════
+       NAVIGATION
+  ══════════════════════════════════════════════ -->
+  <nav role="navigation" aria-label="Main navigation">
+    <a href="#hero" class="nav-logo" aria-label="Home">[YN]<span>.dev</span></a>
+
+    <ul class="nav-links" role="list">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#counter-app">Counter App</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <button class="hamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+
+  <!-- ══════════════════════════════════════════════
+       HERO
+  ══════════════════════════════════════════════ -->
+  <section id="hero">
+    <div class="hero-inner">
+
+      <!-- Text side -->
+      <div class="hero-text">
+        <span class="hero-badge">Available for opportunities</span>
+
+        <h1>
+          Hi, I'm <span class="highlight">[Your Name]</span>
+        </h1>
+
+        <p class="hero-subtitle">
+          I'm a&nbsp;<span id="typingText" aria-live="polite">Frontend Developer</span><span style="color:var(--cyan);">_</span><br/>
+          crafting clean, accessible, and performant web experiences.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">View Projects →</a>
+          <a href="#contact"  class="btn btn-ghost">Get In Touch</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-num">5+</span>
+            <span class="stat-label">Projects Built</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num">3+</span>
+            <span class="stat-label">Languages</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num">100%</span>
+            <span class="stat-label">Passion</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Image side -->
+      <div class="hero-image">
+        <div class="avatar-wrap">
+          <img
+            src="images/profile.svg"
+            alt="Profile photo of [Your Name]"
+            width="280"
+            height="280"
+          />
+          <div class="avatar-ring" aria-hidden="true"></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════════
+       ABOUT
+  ══════════════════════════════════════════════ -->
+  <section id="about" aria-labelledby="about-heading">
+    <div class="section-inner">
+
+      <div class="about-grid">
+
+        <div class="about-img-wrap reveal">
+          <img
+            src="images/profile.svg"
+            alt="[Your Name] — Frontend Developer"
+            width="320"
+            height="320"
+            loading="lazy"
+          />
+        </div>
+
+        <div class="about-text reveal">
+          <span class="section-tag">01 / About Me</span>
+          <h2 id="about-heading" class="section-title">A developer who loves<br/>building for the web.</h2>
+          <div class="divider" aria-hidden="true"></div>
+
+          <p>
+            Hello! I'm <strong>[Your Name]</strong>, a passionate frontend developer based in
+            <strong>[Your City, Country]</strong>. I enjoy turning complex problems into
+            simple, beautiful, and intuitive web experiences.
+          </p>
+          <p>
+            Currently studying <strong>[Your Course / Programme]</strong> at
+            <strong>[Your Institution]</strong>. When I'm not coding, you'll find me exploring
+            design systems, reading tech blogs, or working on open-source projects.
+          </p>
+          <p>
+            I believe great software is built at the intersection of <strong>clean code</strong>
+            and <strong>thoughtful design</strong>.
+          </p>
+
+          <div class="info-chips" role="list" aria-label="Personal info">
+            <span class="chip" role="listitem">📍 [Your Location]</span>
+            <span class="chip" role="listitem">🎓 [Your Institution]</span>
+            <span class="chip" role="listitem">📅 [Your Year of Study]</span>
+            <span class="chip" role="listitem">💼 Open to Opportunities</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════════
+       SKILLS
+  ══════════════════════════════════════════════ -->
+  <section id="skills" aria-labelledby="skills-heading">
+    <div class="section-inner">
+
+      <span class="section-tag reveal">02 / Skills</span>
+      <h2 id="skills-heading" class="section-title reveal">Technologies I work with.</h2>
+      <p class="section-subtitle reveal">A snapshot of the tools and languages in my developer toolkit.</p>
+
+      <div class="skills-grid" role="list" aria-label="Skill cards">
+
+        <!-- HTML -->
+        <article class="skill-card reveal" role="listitem">
+          <span class="skill-icon" aria-hidden="true">🌐</span>
+          <h3 class="skill-name">HTML5</h3>
+          <p class="skill-desc">Semantic markup, accessibility (ARIA), and SEO-friendly structure.</p>
+          <div class="skill-bar-wrap" aria-label="HTML proficiency: 90%">
+            <div class="skill-bar-label"><span>Proficiency</span><span>90%</span></div>
+            <div class="skill-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+              <div class="skill-bar-fill" data-pct="90"></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- CSS -->
+        <article class="skill-card reveal" role="listitem">
+          <span class="skill-icon" aria-hidden="true">🎨</span>
+          <h3 class="skill-name">CSS3</h3>
+          <p class="skill-desc">Flexbox, Grid, animations, responsive design, and CSS variables.</p>
+          <div class="skill-bar-wrap" aria-label="CSS proficiency: 85%">
+            <div class="skill-bar-label"><span>Proficiency</span><span>85%</span></div>
+            <div class="skill-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
+              <div class="skill-bar-fill" data-pct="85"></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- JavaScript -->
+        <article class="skill-card reveal" role="listitem">
+          <span class="skill-icon" aria-hidden="true">⚡</span>
+          <h3 class="skill-name">JavaScript</h3>
+          <p class="skill-desc">ES6+, DOM manipulation, event-driven programming, and async JS.</p>
+          <div class="skill-bar-wrap" aria-label="JavaScript proficiency: 80%">
+            <div class="skill-bar-label"><span>Proficiency</span><span>80%</span></div>
+            <div class="skill-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
+              <div class="skill-bar-fill" data-pct="80"></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Git -->
+        <article class="skill-card reveal" role="listitem">
+          <span class="skill-icon" aria-hidden="true">🔧</span>
+          <h3 class="skill-name">Git & GitHub</h3>
+          <p class="skill-desc">Version control, branching, pull requests, and GitHub Pages deployment.</p>
+          <div class="skill-bar-wrap" aria-label="Git proficiency: 75%">
+            <div class="skill-bar-label"><span>Proficiency</span><span>75%</span></div>
+            <div class="skill-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+              <div class="skill-bar-fill" data-pct="75"></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Responsive Design -->
+        <article class="skill-card reveal" role="listitem">
+          <span class="skill-icon" aria-hidden="true">📱</span>
+          <h3 class="skill-name">Responsive Design</h3>
+          <p class="skill-desc">Mobile-first layouts, media queries, and cross-browser compatibility.</p>
+          <div class="skill-bar-wrap" aria-label="Responsive Design proficiency: 82%">
+            <div class="skill-bar-label"><span>Proficiency</span><span>82%</span></div>
+            <div class="skill-bar" role="progressbar" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100">
+              <div class="skill-bar-fill" data-pct="82"></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Problem Solving -->
+        <article class="skill-card reveal" role="listitem">
+          <span class="skill-icon" aria-hidden="true">🧠</span>
+          <h3 class="skill-name">Problem Solving</h3>
+          <p class="skill-desc">Algorithmic thinking, debugging, and building efficient logic.</p>
+          <div class="skill-bar-wrap" aria-label="Problem Solving proficiency: 78%">
+            <div class="skill-bar-label"><span>Proficiency</span><span>78%</span></div>
+            <div class="skill-bar" role="progressbar" aria-valuenow="78" aria-valuemin="0" aria-valuemax="100">
+              <div class="skill-bar-fill" data-pct="78"></div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════════
+       PROJECTS
+  ══════════════════════════════════════════════ -->
+  <section id="projects" aria-labelledby="projects-heading">
+    <div class="section-inner">
+
+      <span class="section-tag reveal">03 / Projects</span>
+      <h2 id="projects-heading" class="section-title reveal">Things I've built.</h2>
+      <p class="section-subtitle reveal">A collection of projects that demonstrate my skills in action.</p>
+
+      <div class="projects-grid">
+
+        <!-- Project 1: Counter App -->
+        <article class="project-card reveal">
+          <img
+            src="images/counter-app.svg"
+            alt="Screenshot of the Interactive Counter App showing a number display with increment and decrement buttons"
+            class="project-thumb"
+            width="400"
+            height="180"
+            loading="lazy"
+          />
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="project-tag">HTML</span>
+              <span class="project-tag">CSS</span>
+              <span class="project-tag">JavaScript</span>
+            </div>
+            <h3 class="project-title">Interactive Counter App</h3>
+            <p class="project-desc">
+              A feature-rich counter with adjustable step size, keyboard shortcuts,
+              negative value support, and localStorage persistence. Built with
+              vanilla JavaScript — no dependencies.
+            </p>
+            <div class="project-links">
+              <a href="#counter-app" class="project-link live" aria-label="View Counter App live demo">Live Demo ↗</a>
+              <a href="https://github.com/[your-username]/[your-repo]" class="project-link code" target="_blank" rel="noopener noreferrer" aria-label="View Counter App source code on GitHub">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2: To-Do List -->
+        <article class="project-card reveal">
+          <img
+            src="images/todo-app.svg"
+            alt="Screenshot of the To-Do List app showing tasks with checkboxes in a dark themed interface"
+            class="project-thumb"
+            width="400"
+            height="180"
+            loading="lazy"
+          />
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="project-tag">HTML</span>
+              <span class="project-tag">CSS</span>
+              <span class="project-tag">JavaScript</span>
+            </div>
+            <h3 class="project-title">To-Do List App</h3>
+            <p class="project-desc">
+              A task management app with add, complete, and delete functionality.
+              Tasks persist in localStorage so they survive page refreshes. Includes
+              filter tabs: All, Active, and Completed.
+            </p>
+            <div class="project-links">
+              <a href="https://[your-username].github.io/[your-repo]" class="project-link live" target="_blank" rel="noopener noreferrer" aria-label="View To-Do List app live">Live Link ↗</a>
+              <a href="https://github.com/[your-username]/[your-repo]" class="project-link code"  target="_blank" rel="noopener noreferrer" aria-label="View To-Do List source code">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3: Portfolio -->
+        <article class="project-card reveal">
+          <div class="project-thumb" style="background:linear-gradient(135deg,#0d1b2a,#1e3a5f);display:flex;align-items:center;justify-content:center;" role="img" aria-label="Portfolio website visual">
+            <span style="font-family:'Syne',sans-serif;font-size:2.5rem;font-weight:800;color:rgba(0,212,255,0.7);">[YN].dev</span>
+          </div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="project-tag">HTML</span>
+              <span class="project-tag">CSS</span>
+              <span class="project-tag">JavaScript</span>
+              <span class="project-tag">GitHub Pages</span>
+            </div>
+            <h3 class="project-title">Personal Portfolio Website</h3>
+            <p class="project-desc">
+              This very portfolio! Designed and built from scratch with a focus on
+              accessibility, smooth scroll animations, responsive layout, and a
+              distinctive dark-ocean aesthetic. Deployed on GitHub Pages.
+            </p>
+            <div class="project-links">
+              <a href="https://[your-username].github.io/portfolio" class="project-link live" target="_blank" rel="noopener noreferrer" aria-label="View portfolio live">Live Link ↗</a>
+              <a href="https://github.com/[your-username]/portfolio"  class="project-link code"  target="_blank" rel="noopener noreferrer" aria-label="View portfolio source code">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════════
+       COUNTER APP (Embedded / Integrated Project)
+  ══════════════════════════════════════════════ -->
+  <div id="counter-app" aria-labelledby="counter-heading">
+    <div class="section-inner">
+
+      <span class="section-tag reveal">04 / Live Project</span>
+      <h2 id="counter-heading" class="section-title reveal">Counter App — Live Demo</h2>
+      <p class="section-subtitle reveal">
+        Try the interactive counter below. Use the buttons, adjust the step, or press
+        <kbd style="background:var(--bg-card);border:1px solid var(--border);padding:1px 6px;border-radius:4px;font-size:0.78rem;">↑ ↓</kbd>
+        on your keyboard.
+      </p>
+
+      <div class="counter-wrapper">
+        <div class="counter-card reveal">
+
+          <p class="counter-label" id="counter-label">Current Count</p>
+
+          <div
+            id="counterDisplay"
+            class="counter-display"
+            role="status"
+            aria-live="polite"
+            aria-label="Counter value"
+          >0</div>
+
+          <div class="counter-controls" role="group" aria-label="Counter controls">
+            <button id="decrementBtn" class="counter-btn decrement" aria-label="Decrease counter">−</button>
+            <button id="resetBtn"     class="counter-btn reset"     aria-label="Reset counter to zero">Reset</button>
+            <button id="incrementBtn" class="counter-btn increment" aria-label="Increase counter">+</button>
+          </div>
+
+          <div class="step-wrap" aria-label="Step size control">
+            <span>Step:</span>
+            <input
+              type="range"
+              id="stepInput"
+              min="1"
+              max="10"
+              value="1"
+              aria-label="Adjust step size"
+            />
+            <span id="stepLabel" aria-live="polite">1</span>
+          </div>
+
+          <p id="counterHistory" class="counter-history" aria-live="polite"></p>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+
+  <!-- ══════════════════════════════════════════════
+       CONTACT
+  ══════════════════════════════════════════════ -->
+  <section id="contact" aria-labelledby="contact-heading">
+    <div class="section-inner">
+
+      <span class="section-tag reveal">05 / Contact</span>
+      <h2 id="contact-heading" class="section-title reveal">Let's work together.</h2>
+      <p class="section-subtitle reveal">Have a project in mind or just want to say hi? My inbox is open.</p>
+
+      <div class="contact-grid">
+
+        <!-- Contact Info -->
+        <div class="contact-info reveal">
+          <h3>Get In Touch</h3>
+          <p>
+            I'm currently looking for internship and junior developer opportunities.
+            Whether you have a question, a project, or just want to connect — feel free to reach out!
+          </p>
+
+          <nav class="contact-links" aria-label="Contact links">
+            <a href="mailto:your.email@example.com" class="contact-link" aria-label="Send email">
+              <span class="contact-link-icon" aria-hidden="true">✉️</span>
+              your.email@example.com
+            </a>
+            <a href="https://github.com/[your-username]" class="contact-link" target="_blank" rel="noopener noreferrer" aria-label="Visit GitHub profile">
+              <span class="contact-link-icon" aria-hidden="true">🐙</span>
+              github.com/[your-username]
+            </a>
+            <a href="https://linkedin.com/in/[your-profile]" class="contact-link" target="_blank" rel="noopener noreferrer" aria-label="Visit LinkedIn profile">
+              <span class="contact-link-icon" aria-hidden="true">💼</span>
+              linkedin.com/in/[your-profile]
+            </a>
+            <a href="https://twitter.com/[your-handle]" class="contact-link" target="_blank" rel="noopener noreferrer" aria-label="Visit Twitter profile">
+              <span class="contact-link-icon" aria-hidden="true">🐦</span>
+              @[your-handle]
+            </a>
+          </nav>
+        </div>
+
+        <!-- Contact Form -->
+        <form id="contactForm" class="contact-form reveal" novalidate aria-label="Contact form">
+
+          <div class="form-group">
+            <label for="nameInput">Your Name</label>
+            <input
+              type="text"
+              id="nameInput"
+              name="name"
+              placeholder="John Doe"
+              autocomplete="name"
+              required
+              aria-required="true"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="emailInput">Email Address</label>
+            <input
+              type="email"
+              id="emailInput"
+              name="email"
+              placeholder="john@example.com"
+              autocomplete="email"
+              required
+              aria-required="true"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="messageInput">Message</label>
+            <textarea
+              id="messageInput"
+              name="message"
+              placeholder="Tell me about your project…"
+              rows="5"
+              required
+              aria-required="true"
+            ></textarea>
+          </div>
+
+          <p id="formMsg" class="form-msg" aria-live="polite"></p>
+
+          <button type="submit" class="btn btn-primary" style="align-self:flex-start;">
+            Send Message →
+          </button>
+
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════════════ -->
+  <footer role="contentinfo">
+    <div class="footer-inner">
+      <p>© <span id="currentYear">2025</span> <a href="#hero">[Your Name]</a>. Built with HTML, CSS &amp; JavaScript.</p>
+
+      <nav class="footer-socials" aria-label="Social media links">
+        <a href="https://github.com/[your-username]"   class="footer-social" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GH</a>
+        <a href="https://linkedin.com/in/[your-profile]" class="footer-social" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
+        <a href="mailto:your.email@example.com"         class="footer-social" aria-label="Email">@</a>
+      </nav>
+    </div>
+  </footer>
+
+
+  <!-- ══════════════════════════════════════════════
+       SCRIPTS
+  ══════════════════════════════════════════════ -->
+  <script src="js/counter.js"></script>
+  <script src="js/main.js"></script>
+
+</body>
+</html>

@@ -12,3 +12,8 @@ Open `index.html` in a browser. No build tools or dependencies are required. Ope
 
 ## Deployment
 The live assignment website is deployed separately from the main portfolio homepage. The source folder is kept in this repository so the HTML and CSS remain available for review.
+
+## Published links
+- **GitHub portfolio repository:** https://github.com/japhethnnanna-cpu/portfolio-japfetooo
+- **Assignment source folder:** https://github.com/japhethnnanna-cpu/portfolio-japfetooo/tree/main/assignment4-flexbox
+- **Live assignment website:** https://assignment4-flexbox.vercel.app/

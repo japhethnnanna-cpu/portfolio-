@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flexbox Calculation Lab</title>
+  <style>
+    *{box-sizing:border-box}body{margin:0;padding:32px;background:#f4f7fb;color:#14243b;font:15px/1.5 system-ui,sans-serif}.wrap{max-width:1280px;margin:auto}.panel{margin:0 0 22px;padding:22px;border:1px solid #dce5f0;border-radius:16px;background:white}.panel h2{margin:0 0 6px}.sub{color:#64748b;margin:0 0 16px}.items{height:74px;display:flex;align-items:stretch;border:0;border-radius:10px;overflow:hidden;background:#f8fbff}.item{display:flex;align-items:center;justify-content:center;min-width:0;background:#dcecff;border:1px solid #8bb9f7;color:#154a91;font-weight:800;text-align:center}.item.grow2{background:#d9f6f0;border-color:#78cdbd;color:#116c5c}.readout{display:flex;gap:12px;flex-wrap:wrap;margin-top:12px}.readout span{display:inline-block;padding:6px 10px;border-radius:8px;background:#edf2f8;color:#344862;font-size:13px;font-variant-numeric:tabular-nums}.distribution{width:1000px;max-width:100%;height:64px;display:flex;align-items:center;justify-content:space-between;gap:0;margin:8px 0 14px}.tile{flex:0 0 160px}.distribution.around{justify-content:space-around}.distribution.evenly{justify-content:space-evenly}.tile{width:160px;height:54px;display:grid;place-items:center;background:#dcecff;border:1px solid #8bb9f7;border-radius:8px;color:#154a91;font-weight:800}.measure{padding:10px 12px;background:#0d1b32;color:#dce8f7;border-radius:10px;font:12px/1.6 ui-monospace,monospace;white-space:pre-wrap}.small{font-size:12px;color:#718096}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <h1>Flexbox calculation lab</h1>
+    <p class="sub">The displayed widths are read from rendered element bounding boxes in Chromium.</p>
+    <section class="panel">
+      <h2>Task 4(a) — 1000px container, three 160px items</h2>
+      <p class="sub">A total of 520px remains after the three items are placed.</p>
+      <p class="small">space-between</p><div class="distribution" id="between"><div class="tile">160px</div><div class="tile">160px</div><div class="tile">160px</div></div>
+      <p class="small">space-around</p><div class="distribution around" id="around"><div class="tile">160px</div><div class="tile">160px</div><div class="tile">160px</div></div>
+      <p class="small">space-evenly</p><div class="distribution evenly" id="evenly"><div class="tile">160px</div><div class="tile">160px</div><div class="tile">160px</div></div>
+      <div class="measure" id="spacing-output">Measuring layout…</div>
+    </section>
+    <section class="panel">
+      <h2>Task 4(b) — 1200px container, flex-grow factors 1 : 2 : 1</h2>
+      <p class="sub">Three 200px bases; 600px free space is distributed according to grow factors.</p>
+      <div class="items" id="grow-container" style="width:100%;max-width:1200px">
+        <div class="item" style="flex:1 1 200px">Item 1</div>
+        <div class="item grow2" style="flex:2 1 200px">Item 2</div>
+        <div class="item" style="flex:1 1 200px">Item 3</div>
+      </div>
+      <div class="measure" id="grow-output">Measuring layout…</div>
+    </section>
+    <section class="panel">
+      <h2>Task 4(c) — 600px container, shrink factors 1 and 2</h2>
+      <p class="sub">Two 400px bases create a 200px deficit. The shrink factors are scaled by each base size.</p>
+      <div class="items" id="shrink-container" style="width:600px;max-width:100%">
+        <div class="item" style="flex:0 1 400px">Item 1 · shrink 1</div>
+        <div class="item grow2" style="flex:0 2 400px">Item 2 · shrink 2</div>
+      </div>
+      <div class="measure" id="shrink-output">Measuring layout…</div>
+    </section>
+  </main>
+  <script>
+    const px = n => `${n.toFixed(2)}px`;
+    function measureGaps(id) {
+      const el = document.getElementById(id);
+      const boxes = [...el.children].map(node => node.getBoundingClientRect());
+      const parent = el.getBoundingClientRect();
+      return {left: boxes[0].left-parent.left, between: boxes[1].left-boxes[0].right, right: parent.right-boxes[2].right};
+    }
+    const b = measureGaps('between'), a = measureGaps('around'), e = measureGaps('evenly');
+    document.getElementById('spacing-output').textContent =
+      `Measured free-space distribution (pixels)\nspace-between: internal gap ${px(b.between)}; outer gaps ${px(b.left)} and ${px(b.right)}\nspace-around: internal gap ${px(a.between)}; outer gaps ${px(a.left)} and ${px(a.right)}\nspace-evenly: internal gap ${px(e.between)}; outer gaps ${px(e.left)} and ${px(e.right)}`;
+    const measureItems = id => [...document.querySelector(`#${id}`).children].map(el => el.getBoundingClientRect().width);
+    document.getElementById('grow-output').textContent = 'Measured item widths: ' + measureItems('grow-container').map(px).join(' · ');
+    document.getElementById('shrink-output').textContent = 'Measured item widths: ' + measureItems('shrink-container').map(px).join(' · ');
+  </script>
+</body>
+</html>

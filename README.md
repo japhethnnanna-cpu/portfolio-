@@ -59,3 +59,10 @@ portfolio/
 ---
 
 Built with ❤️ and vanilla JavaScript.
+
+## Assignment 4 — CSS Flexbox Layout and Positioning
+
+The responsive Flexbox implementation and calculation demonstration are available in [`assignment4-flexbox/`](./assignment4-flexbox/).
+
+- **Live assignment website:** https://assignment4-flexbox.vercel.app/
+- **Assignment source:** https://github.com/japhethnnanna-cpu/portfolio-japfetooo/tree/main/assignment4-flexbox

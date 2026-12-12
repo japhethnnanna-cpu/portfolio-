@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Japheth Odii Nnanna — computer engineering student exploring software, hardware and cybersecurity.">
+  <title>Japheth Nnanna | Computer Engineering</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Japheth Nnanna home">JN<span>.</span></a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#approach">Approach</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <p class="eyebrow">COMPUTER ENGINEERING · BUILDING WITH PURPOSE</p>
+        <h1 id="hero-title">Hello, I’m <span>Japheth Nnanna.</span></h1>
+        <p class="hero-tagline">A computer engineering student exploring software, hardware and cybersecurity to solve real problems.</p>
+        <a class="button button-primary" href="#skills">Explore my skills <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="hero-orbit orbit-one" aria-hidden="true"></div>
+      <div class="hero-orbit orbit-two" aria-hidden="true"></div>
+    </section>
+
+    <section class="section skills-section" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">WHAT I AM WORKING ON</p>
+            <h2 id="skills-title">Skills & learning paths</h2>
+          </div>
+          <p class="section-intro">A practical mix of foundations and emerging interests. Each card shows my current learning status.</p>
+        </div>
+        <div class="cards" id="skills-cards">
+          <article class="skill-card">
+            <span class="status status-learning">Learning</span>
+            <div class="card-icon" aria-hidden="true">{ }</div>
+            <h3>C Programming</h3>
+            <p>Building confidence with variables, functions, arrays, pointers and structured programs.</p>
+            <a href="#contact" class="learn-link">Learn more <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="skill-card">
+            <span class="status status-learning">Learning</span>
+            <div class="card-icon" aria-hidden="true">Py</div>
+            <h3>Python</h3>
+            <p>Practising problem-solving and using Python as a foundation for automation and machine learning.</p>
+            <a href="#contact" class="learn-link">Learn more <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="skill-card">
+            <span class="status status-new">New</span>
+            <div class="card-icon" aria-hidden="true">⌘</div>
+            <h3>Cybersecurity</h3>
+            <p>Exploring networking, defensive security, threat analysis and responsible security practice.</p>
+            <a href="#contact" class="learn-link">Learn more <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="skill-card">
+            <span class="status status-learning">Learning</span>
+            <div class="card-icon" aria-hidden="true">⚙</div>
+            <h3>Computer Hardware</h3>
+            <p>Connecting hardware concepts with practical troubleshooting, embedded systems and devices.</p>
+            <a href="#contact" class="learn-link">Learn more <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="skill-card">
+            <span class="status status-new">New</span>
+            <div class="card-icon" aria-hidden="true">ML</div>
+            <h3>Machine Learning</h3>
+            <p>Strengthening the mathematics and programming foundations needed to build useful ML systems.</p>
+            <a href="#contact" class="learn-link">Learn more <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="skill-card">
+            <span class="status status-learning">Learning</span>
+            <div class="card-icon" aria-hidden="true">RAG</div>
+            <h3>RAG Applications</h3>
+            <p>Learning how retrieval, embeddings and language models can make information more accessible.</p>
+            <a href="#contact" class="learn-link">Learn more <span aria-hidden="true">↗</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section approach-section" id="approach" aria-labelledby="approach-title">
+      <div class="container">
+        <p class="eyebrow">CSS POSITIONING IN PRACTICE</p>
+        <h2 id="approach-title">A layout that stays usable</h2>
+        <p class="approach-copy">The navigation remains visible while scrolling, the hero content is centred with Flexbox, and the back-to-top control stays in the lower-right corner. The accompanying report explains each positioning mode and where it is used.</p>
+        <div class="position-note">
+          <span class="position-dot"></span>
+          <p><strong>Design principle:</strong> fixed controls should remain easy to reach without hiding essential page content.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-inner">
+        <div>
+          <p class="eyebrow">LET’S CONNECT</p>
+          <h2 id="contact-title">Curiosity should lead to building.</h2>
+          <p>Open to learning, practical projects and conversations about technology.</p>
+        </div>
+        <a class="button button-outline" href="#skills">Explore skills <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Japheth Nnanna</p>
+      <a href="#top">Back to the beginning ↑</a>
+    </div>
+  </footer>
+
+  <a class="back-to-top" href="#top" aria-label="Back to top" title="Back to top">↑</a>
+  <script>
+    // Reveal the fixed Back to top control only when the page end is reached.
+    // The footer's bottom padding reserves a clear area so the control does not cover content.
+    (() => {
+      const control = document.querySelector('.back-to-top');
+      const updateControl = () => {
+        const doc = document.documentElement;
+        const atPageEnd = window.scrollY + window.innerHeight >= doc.scrollHeight - 4;
+        control.classList.toggle('is-visible', atPageEnd);
+      };
+      window.addEventListener('scroll', updateControl, { passive: true });
+      window.addEventListener('resize', updateControl);
+      updateControl();
+    })();
+  </script>
+</body>
+</html>

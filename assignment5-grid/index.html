@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Japheth Odii Nnanna's student portfolio demonstrating CSS Grid and responsive project layouts.">
+  <title>Japheth Nnanna | Grid Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+  <div class="page-layout">
+    <header class="site-header" id="header">
+      <div class="container header-inner">
+        <a class="brand" href="#top">Japheth Nnanna</a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="main-content" id="main">
+      <section class="intro-section" aria-labelledby="page-title">
+        <div class="container intro-inner">
+          <p class="eyebrow">COMPUTER ENGINEERING STUDENT</p>
+          <h1 id="page-title">Learning by building useful things.</h1>
+          <p class="intro-copy">I am interested in software, hardware systems and cybersecurity. I enjoy turning ideas into practical projects and improving them through testing.</p>
+          <a class="text-link" href="#projects">View selected projects <span aria-hidden="true">→</span></a>
+        </div>
+      </section>
+
+      <section class="about-section section" id="about" aria-labelledby="about-title">
+        <div class="container">
+          <p class="eyebrow">A LITTLE ABOUT ME</p>
+          <div class="about-grid">
+            <div class="about-copy">
+              <h2 id="about-title">Technology is most interesting when it solves a real problem.</h2>
+              <p>I am Japheth Odii Nnanna, a Computer Engineering student. My interests connect programming with the physical systems computers depend on. I am developing my skills in programming, machine learning and defensive cybersecurity while learning through practical work.</p>
+              <p>I value understanding how a system works, testing assumptions and documenting what I learn. My goal is to create technology that is useful, reliable and accessible.</p>
+              <div class="about-facts">
+                <span>Programming foundations</span>
+                <span>Hardware and embedded systems</span>
+                <span>Cybersecurity learning</span>
+              </div>
+            </div>
+            <div class="about-photo-wrap">
+              <img class="about-photo" src="assets/about-portrait.svg" alt="Illustration of a student working at a computer">
+              <p class="photo-caption">Curiosity, practice and persistence.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="skills-section section" id="skills" aria-labelledby="skills-title">
+        <div class="container">
+          <p class="eyebrow">CURRENT LEARNING AREAS</p>
+          <h2 id="skills-title">Skills I am developing</h2>
+          <div class="skills-cards">
+            <article class="skills-card"><h3>Programming</h3><p>Practising C, Python and structured problem-solving.</p></article>
+            <article class="skills-card"><h3>Hardware systems</h3><p>Learning how microcontrollers, sensors and displays work together.</p></article>
+            <article class="skills-card"><h3>Cybersecurity</h3><p>Building foundations in networking and defensive security.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="projects-section section" id="projects" aria-labelledby="projects-title">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">SELECTED WORK</p>
+              <h2 id="projects-title">Projects and experiments</h2>
+            </div>
+            <p class="section-intro">A selection of learning projects, prototypes and experiments. The gallery uses CSS Grid to adapt to different screen sizes.</p>
+          </div>
+          <div class="projects-grid" id="projects-grid">
+            <article class="project-card featured">
+              <div class="project-visual">
+                <img src="assets/project-urag.svg" alt="Abstract illustration for a university assistant project">
+                <div class="project-caption"><span>Featured project</span><h3>Urag — University Assistant</h3></div>
+              </div>
+              <div class="project-details"><p>A university information assistant built around a structured knowledge base, retrieval and grounded responses.</p><a href="https://uictorag.vercel.app/" target="_blank" rel="noreferrer">View project <span aria-hidden="true">↗</span></a></div>
+            </article>
+            <article class="project-card">
+              <div class="project-visual">
+                <img src="assets/project-prepora.svg" alt="Abstract illustration for a study preparation platform">
+                <div class="project-caption"><span>Learning platform</span><h3>Prepora</h3></div>
+              </div>
+              <div class="project-details"><p>A study preparation platform concept with course resources, quizzes and revision support.</p><a href="https://prepora-quiz-app.vercel.app/" target="_blank" rel="noreferrer">View project <span aria-hidden="true">↗</span></a></div>
+            </article>
+            <article class="project-card">
+              <div class="project-visual">
+                <img src="assets/project-embedded.svg" alt="Abstract illustration of an embedded electronics project">
+                <div class="project-caption"><span>Hardware prototype</span><h3>Fingerprint Attendance</h3></div>
+              </div>
+              <div class="project-details"><p>An embedded attendance-device prototype exploring fingerprint input, an ESP32 controller and an LCD interface.</p><a href="#contact">Project notes <span aria-hidden="true">↗</span></a></div>
+            </article>
+            <article class="project-card">
+              <div class="project-visual">
+                <img src="assets/project-cyber.svg" alt="Abstract illustration representing cybersecurity learning">
+                <div class="project-caption"><span>Ongoing learning</span><h3>Cybersecurity Lab</h3></div>
+              </div>
+              <div class="project-details"><p>Hands-on learning in networking, system security, threat awareness and defensive practices.</p><a href="#contact">Learning focus <span aria-hidden="true">↗</span></a></div>
+            </article>
+            <article class="project-card">
+              <div class="project-visual">
+                <img src="assets/project-grid.svg" alt="Abstract illustration of a CSS grid layout">
+                <div class="project-caption"><span>Frontend exercise</span><h3>Responsive Layouts</h3></div>
+              </div>
+              <div class="project-details"><p>Practical exercises in semantic HTML, CSS Flexbox, Grid and responsive design.</p><a href="grid-lab.html">Open Grid lab <span aria-hidden="true">↗</span></a></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section section" id="contact" aria-labelledby="contact-title">
+        <div class="container contact-inner">
+          <div><p class="eyebrow">CONTACT</p><h2 id="contact-title">Keep learning. Keep building.</h2><p>This portfolio is a record of what I am learning and the projects I am working to improve.</p></div>
+          <a class="contact-link" href="https://github.com/japhethnnanna-cpu/portfolio-japfetooo" target="_blank" rel="noreferrer">GitHub repository ↗</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="footer">
+      <div class="container footer-inner"><p>© 2026 Japheth Odii Nnanna</p><a href="#top">Back to top ↑</a></div>
+    </footer>
+  </div>
+</body>
+</html>

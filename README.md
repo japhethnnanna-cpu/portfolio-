@@ -66,3 +66,10 @@ The responsive Flexbox implementation and calculation demonstration are availabl
 
 - **Live assignment website:** https://assignment4-flexbox.vercel.app/
 - **Assignment source:** https://github.com/japhethnnanna-cpu/portfolio-japfetooo/tree/main/assignment4-flexbox
+
+## Assignment 5 — CSS Grid and Advanced Layouts
+
+The responsive CSS Grid implementation and calculation lab are available in [`assignment5-grid/`](./assignment5-grid/).
+
+- **Live assignment website:** https://assignment5-grid.vercel.app/
+- **Assignment source:** https://github.com/japhethnnanna-cpu/portfolio-japfetooo/tree/main/assignment5-grid

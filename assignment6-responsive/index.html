@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Japheth Odii Nnanna's mobile-first responsive portfolio demonstrating accessible navigation, fluid typography and responsive imagery.">
+  <meta name="theme-color" content="#f6f8fb">
+  <title>Japheth Nnanna | Responsive Portfolio</title>
+  <link rel="preload" as="image" href="assets/hero-portrait-480.svg" imagesrcset="assets/hero-portrait-480.svg 480w, assets/hero-portrait-960.svg 960w" imagesizes="(max-width: 639px) 88vw, (max-width: 1023px) 45vw, 480px">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#top" aria-label="Japheth Nnanna, home">Japheth Nnanna<span>.</span></a>
+    <input class="menu-toggle" type="checkbox" id="menu-toggle" aria-label="Toggle navigation menu">
+    <label class="menu-button" for="menu-toggle"><span class="menu-icon" aria-hidden="true">☰</span> Menu</label>
+    <nav class="site-nav" aria-label="Main navigation">
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li><li><a href="#projects">Projects</a></li><li><a href="#skills">Skills</a></li><li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero-section" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">COMPUTER ENGINEERING STUDENT</p>
+        <h1 id="hero-title">Learning by building useful things.</h1>
+        <p>I am Japheth Odii Nnanna, a student interested in software, hardware systems and cybersecurity. I enjoy turning ideas into practical projects and improving them through testing.</p>
+        <a class="button" href="#projects">Explore my projects <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="hero-image-wrap">
+        <img class="hero-image" src="assets/hero-portrait-480.svg"
+          srcset="assets/hero-portrait-480.svg 480w, assets/hero-portrait-960.svg 960w"
+          sizes="(max-width: 639px) 88vw, (max-width: 1023px) 45vw, 480px"
+          width="960" height="640"
+          alt="Illustration of a student working at a computer with electronic components nearby">
+      </div>
+    </div>
+  </section>
+  <section class="section about-section" id="about" aria-labelledby="about-title">
+    <div class="container">
+      <p class="eyebrow">ABOUT ME</p>
+      <div class="about-grid">
+        <div class="about-copy">
+          <h2 id="about-title">Technology is most interesting when it solves a real problem.</h2>
+          <p>I am developing my skills in programming, machine learning and defensive cybersecurity while learning through practical work. My interests connect software with the physical systems computers depend on.</p>
+          <p>I value understanding how a system works, testing assumptions and documenting what I learn. My goal is to create technology that is useful, reliable and accessible.</p>
+        </div>
+        <div class="about-image-wrap">
+          <img class="about-image" src="assets/about-portrait.svg" width="640" height="800" alt="Illustration representing a computer engineering student" loading="lazy" decoding="async">
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section projects-section" id="projects" aria-labelledby="projects-title">
+    <div class="container">
+      <p class="eyebrow">SELECTED WORK</p>
+      <h2 id="projects-title">Projects and experiments</h2>
+      <p class="section-intro">A selection of learning projects, prototypes and experiments. The gallery adjusts its column count to the available screen width.</p>
+      <div class="projects-grid">
+        <article class="project-card featured">
+          <div class="project-image-wrap"><img src="assets/project-urag.svg" alt="University assistant interface illustration" width="960" height="540" loading="lazy" decoding="async"><div class="project-caption"><span>Featured project</span><h3>Urag — University Assistant</h3></div></div>
+          <div class="project-details"><p>A university information assistant built around a structured knowledge base, retrieval and grounded responses.</p><a href="https://uictorag.vercel.app/" target="_blank" rel="noreferrer">View project ↗</a></div>
+        </article>
+        <article class="project-card">
+          <div class="project-image-wrap"><img src="assets/project-prepora.svg" alt="Study preparation application illustration" width="960" height="540" loading="lazy" decoding="async"><div class="project-caption"><span>Learning platform</span><h3>Prepora</h3></div></div>
+          <div class="project-details"><p>A study preparation platform concept with course resources, quizzes and revision support.</p><a href="https://prepora-quiz-app.vercel.app/" target="_blank" rel="noreferrer">View project ↗</a></div>
+        </article>
+        <article class="project-card">
+          <div class="project-image-wrap"><img src="assets/project-embedded.svg" alt="Embedded electronics and microcontroller illustration" width="960" height="540" loading="lazy" decoding="async"><div class="project-caption"><span>Hardware prototype</span><h3>Fingerprint Attendance</h3></div></div>
+          <div class="project-details"><p>An embedded attendance-device prototype exploring fingerprint input, an ESP32 controller and an LCD interface.</p><a href="#contact">Project notes ↗</a></div>
+        </article>
+        <article class="project-card">
+          <div class="project-image-wrap"><img src="assets/project-cyber.svg" alt="Cybersecurity shield illustration" width="960" height="540" loading="lazy" decoding="async"><div class="project-caption"><span>Ongoing learning</span><h3>Cybersecurity Lab</h3></div></div>
+          <div class="project-details"><p>Hands-on learning in networking, system security, threat awareness and defensive practices.</p><a href="#contact">Learning focus ↗</a></div>
+        </article>
+        <article class="project-card">
+          <div class="project-image-wrap"><img src="assets/project-responsive.svg" alt="Responsive website layout illustration" width="960" height="540" loading="lazy" decoding="async"><div class="project-caption"><span>Frontend exercise</span><h3>Responsive Layouts</h3></div></div>
+          <div class="project-details"><p>Practical exercises in semantic HTML, CSS Flexbox, Grid and responsive design.</p><a href="#contact">View exercise ↗</a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section class="section skills-section" id="skills" aria-labelledby="skills-title">
+    <div class="container">
+      <p class="eyebrow">CURRENT LEARNING AREAS</p><h2 id="skills-title">Skills I am developing</h2>
+      <div class="skills-row">
+        <article class="skill-card"><h3>Programming</h3><p>Practising C, Python and structured problem-solving.</p></article>
+        <article class="skill-card"><h3>Hardware systems</h3><p>Learning how microcontrollers, sensors and displays work together.</p></article>
+        <article class="skill-card"><h3>Cybersecurity</h3><p>Building foundations in networking and defensive security.</p></article>
+      </div>
+    </div>
+  </section>
+  <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+    <div class="container contact-inner">
+      <div><p class="eyebrow">CONTACT</p><h2 id="contact-title">Keep learning. Keep building.</h2><p>This portfolio is a record of what I am learning and the projects I am working to improve.</p></div>
+      <a class="button button-secondary" href="https://github.com/japhethnnanna-cpu/portfolio-japfetooo" target="_blank" rel="noreferrer">GitHub repository ↗</a>
+    </div>
+  </section>
+</main>
+<footer class="site-footer"><div class="container footer-inner"><p>© 2026 Japheth Odii Nnanna</p><a href="#top">Back to top ↑</a></div></footer>
+</body></html>

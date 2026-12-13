@@ -73,3 +73,10 @@ The responsive CSS Grid implementation and calculation lab are available in [`as
 
 - **Live assignment website:** https://assignment5-grid.vercel.app/
 - **Assignment source:** https://github.com/japhethnnanna-cpu/portfolio-japfetooo/tree/main/assignment5-grid
+
+## Assignment 6 — Responsive Web Design
+
+The mobile-first responsive portfolio and keyboard-accessible navigation are available in [`assignment6-responsive/`](./assignment6-responsive/).
+
+- **Live assignment website:** https://assignment6-responsive.vercel.app/
+- **Assignment source:** https://github.com/japhethnnanna-cpu/portfolio-japfetooo/tree/main/assignment6-responsive
